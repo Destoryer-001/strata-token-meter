@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Strata live token meter",
+    "description": "Translucent top token meter with real local Strata IQ3/IQ4 and DeepSeek usage and speed. Cloud and local today totals are shown separately and reset at Beijing 00:00, with today's chart retained. Week and month totals appear only after expanding details and have no charts; week changes Monday 00:00, month changes day 1 00:00 Beijing time. Ignores legacy Qwen3.5-9B and compact/compaction models. When strata-collab is installed, its status and record link merge into the same pill; DeepSeek sessions show no collaboration item. Still independently toggleable.",
+    "detail": "docs/DETAIL.md"
+  }
+}

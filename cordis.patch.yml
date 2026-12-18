@@ -1,0 +1,5 @@
+# strata-token-meter bundle patch: inserts the independent telemetry plugin row.
+# It is deliberately separate from strata-autostart so each can be enabled/disabled in Plugins.
+- insert:
+    - id: strata-token-meter
+      name: 'strata-token-meter'
