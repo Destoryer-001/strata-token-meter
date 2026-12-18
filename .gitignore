@@ -1,2 +1,6 @@
-# Runtime 24-hour usage ledger (token counts only; never package or publish it).
+# Local token usage ledger (aggregate counters only; never package or publish it).
 .data/
+
+# Collaboration reports may contain task text and visible trajectory excerpts.
+.dsh-collab/
+*.tmp

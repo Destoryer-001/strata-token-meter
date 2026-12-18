@@ -1,0 +1,8 @@
+# strata-collab：本地 Qwen4 主模型的主动协同求助插件。
+# 默认配置全部在 config.js；需要覆盖时，在 profile 的 cordis.patch.yml 对 include:strata-collab
+# 增加 config 字段即可（工具页面无需配置）。本行没有客户端条目：状态合并显示在
+# strata-token-meter 的顶部 Token 胶囊里，不新增第二个悬浮条。
+- insert:
+    - id: strata-collab
+      name: 'strata-collab'
+      config: {}

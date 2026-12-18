@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Strata Token 实时状态栏",
-    "description": "顶部半透明 Token 状态栏：本地 IQ3/IQ4 与 DeepSeek 云端真实用量与速度；云端/本地今日总量分开，按北京时间 0 点清零并保留今日图表；详情点击后才显示本周总量与本月总量（只有总数、无图表），周一 0 点/每月 1 日 0 点换周期。忽略已停用的 Qwen3.5-9B 与 compact/compaction。安装 strata-collab 后协同状态与压缩记录入口合并到同一胶囊；DeepSeek 会话不显示协同项。可单独关闭而不影响自动切换。",
+    "title": "Strata Token 状态栏 + 本地模型协同求助",
+    "description": "DSH 整合包：顶部半透明 Token 状态栏显示本地 IQ3/IQ4 与 DeepSeek 云端真实用量和速度，云端/本地今日总量分开，点击详情才有今日图表及本周/本月总量。包内 strata-collab 只在本地 Qwen4 主导时启用：可主动或按阈值向 DeepSeek 辅助模型求助，发送的是压缩后的可见上下文，会产生真实辅助调用；每次在本机 .dsh-collab/reports 写入可能敏感的记录。两条插件可独立开关；DeepSeek 主导的会话不显示协同项也不调用辅助模型。",
     "detail": "docs/DETAIL.md"
   }
 }

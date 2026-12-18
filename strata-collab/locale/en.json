@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Strata local-model collaboration",
+    "description": "Enabled only when Qwen4 IQ4/IQ3 is the primary local model. It detects stalls, compresses visible context, asks DeepSeek for targeted help in five standard sections, and lets the primary model call request_collaboration. Each trigger saves a brief local Markdown record; status is merged into the existing top token pill. DeepSeek-led sessions show no collaboration item and make no helper calls.",
+    "detail": "docs/DETAIL.md"
+  }
+}

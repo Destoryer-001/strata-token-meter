@@ -1,5 +1,9 @@
-# strata-token-meter bundle patch: inserts the independent telemetry plugin row.
-# It is deliberately separate from strata-autostart so each can be enabled/disabled in Plugins.
+# Combined public bundle: installs the Token meter host/client and the optional
+# local-model collaboration host together. Each row keeps its own stable id and
+# can still be disabled independently in Plugins.
 - insert:
     - id: strata-token-meter
       name: 'strata-token-meter'
+    - id: strata-collab
+      name: './strata-collab/index.js'
+      config: {}

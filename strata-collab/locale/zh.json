@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Strata 本地模型协同求助",
+    "description": "仅当本地 Qwen4 IQ4/IQ3 作为主模型时启用：检测卡壳、自动压缩可见轨迹并按五段标准格式向 DeepSeek 求助；主模型也可主动调用 request_collaboration。每次触发在本机写入一份简要沟通压缩记录，状态合并到现有顶部 Token 胶囊。DeepSeek 主导的会话不显示协同项，也不调用辅助模型。",
+    "detail": "docs/DETAIL.md"
+  }
+}

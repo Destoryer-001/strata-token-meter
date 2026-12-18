@@ -1,0 +1,38 @@
+{
+  "name": "strata-collab",
+  "version": "1.4.0",
+  "private": true,
+  "description": "DSH 插件：让两个本地 Qwen4 主力模型在卡壳时向 DeepSeek 寻求针对性协助，并为每次触发保存一份简要的 Markdown 沟通记录。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Destoryer-001/strata-token-meter.git",
+    "directory": "strata-collab"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "engine.js",
+    "config.js",
+    "models.js",
+    "detect.js",
+    "prompt.js",
+    "helper.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

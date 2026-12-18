@@ -1,9 +1,9 @@
 # Strata Token 实时状态栏（strata-token-meter）
 
-版本 **1.3.0**。本仓库只发布 `strata-token-meter` 这个**独立插件**：只负责顶部半透明 Token 状态条与用量统计，不启动 Strata、不选择/切换模型。
+版本 **1.3.0**。本文件说明整合包中的 **Token 状态栏组件** `strata-token-meter`：只负责顶部半透明 Token 状态条与用量统计，不启动 Strata、不选择/切换模型。整合包同时包含的 `strata-collab` 协同求助另有 [独立说明](../strata-collab/README.md)。
 
-- 在 DSH 插件页关闭本插件后，顶部条和遥测停止，已保存的 `.data/usage.json` 保留；其它已安装插件（例如模型自动切换）仍可各自工作。
-- 本插件没有调用、导入或依赖其它本地插件就可以独立运行。与 `strata-autostart` 或 `strata-collab` 的交互都是可选的运行期协作，不是安装前提。
+- 在 DSH 插件页关闭本插件后，顶部条和遥测停止，已保存的 `.data/usage.json` 保留；协同求助仍可独立工作，只是顶部不显示协同状态和报告链接。
+- 本组件没有调用、导入或依赖其它本地插件就可以独立运行。与 `strata-collab` 的交互是可选的运行期协作，不是安装 Token 栏的前提。
 
 ## 界面
 
@@ -23,7 +23,7 @@ DSH 有模型任务在运行时，帧顶部居中显示半透明毛玻璃小胶�
 
 ## v1.1.0 本地协同状态（可选）
 
-> 本仓库不包含 `strata-collab`。下面只说明额外安装了兼容协同插件时的可选行为；没有安装时 Token 栏保持原有行为。
+> `strata-collab` 随整合包一起分发；下面说明安装了兼容协同插件时的可选行为；关闭或未启用它时 Token 栏保持原有行为。
 
 - 只对当前主视图真正保留的会话（`useSessions` 的 `retainedBy.mainView > 0`）请求 `GET /api/strata-collab/status?sessionId=...`；窗口切换/新开窗口后在 400ms 轮询内跟随，不会把另一个本地会话的协同提示显示到当前 DeepSeek 会话。
 - 仅当 `strata-collab` 返回 `active:true` 时，在同一个顶部胶囊内显示协同项：`协同待命`、`协同观察中`、`正在调用协同模型补充思路`、`协同建议已返回`、`主模型已继续处理`、`本轮协同已结束` 或 `协同调用失败`。状态栏主模型空闲时保留胶囊用于显示协同状态；关闭协同插件或 DeepSeek 主导时隐藏协同项（DeepSeek 运行时的 Token 显示不变）。

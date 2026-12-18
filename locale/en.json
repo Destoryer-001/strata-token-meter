@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Strata live token meter",
-    "description": "Translucent top token meter with real local Strata IQ3/IQ4 and DeepSeek usage and speed. Cloud and local today totals are shown separately and reset at Beijing 00:00, with today's chart retained. Week and month totals appear only after expanding details and have no charts; week changes Monday 00:00, month changes day 1 00:00 Beijing time. Ignores legacy Qwen3.5-9B and compact/compaction models. When strata-collab is installed, its status and record link merge into the same pill; DeepSeek sessions show no collaboration item. Still independently toggleable.",
+    "title": "Strata token meter + local-model collaboration",
+    "description": "Combined DSH bundle: a translucent top token meter with real local Strata IQ3/IQ4 and DeepSeek usage and speed, separate cloud/local day totals, and a click-to-open chart and period totals. Its strata-collab component activates only for the two local Qwen4 primary models: it can ask a DeepSeek helper for targeted advice by explicit request or thresholds, sends compressed visible context, makes a real helper call that may consume quota, and writes a potentially sensitive local report under .dsh-collab/reports. Both rows are independently toggleable; DeepSeek-led sessions never show collaboration status or call a helper.",
     "detail": "docs/DETAIL.md"
   }
 }

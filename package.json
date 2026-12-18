@@ -1,8 +1,8 @@
 {
   "name": "strata-token-meter",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
-  "description": "Independent DSH plugin: translucent top-bar live token speed meter and usage chart for DeepSeek cloud and local Strata IQ3/IQ4 models, with cloud/local day totals shown separately and week/month totals in the detail panel.",
+  "description": "Combined DSH plugin release: translucent top-bar live token speed meter and usage chart for DeepSeek cloud and local Strata IQ3/IQ4 models, plus local-model collaboration that asks a DeepSeek helper for targeted help when stuck.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -17,10 +17,12 @@
     "dsh",
     "dsh-plugin",
     "token-meter",
-    "usage"
+    "usage",
+    "strata",
+    "collaboration"
   ],
   "scripts": {
-    "test": "node tests/telemetry.test.mjs"
+    "test": "node tests/telemetry.test.mjs && node strata-collab/tests/core.test.mjs && node strata-collab/tests/engine.test.mjs"
   },
   "type": "module",
   "exports": {
@@ -38,7 +40,11 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "tests",
+    "strata-collab",
+    "assets",
+    "screenshots.json"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
